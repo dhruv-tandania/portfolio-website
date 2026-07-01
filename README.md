@@ -34,7 +34,7 @@ The purpose of this project is to practice web development fundamentals while cr
 
 ## 🌐 Live Demo
 
-https://your-portfolio-link.com
+http://127.0.0.1:3004/index.html?vscode-livepreview=true
 
 ## 🤝 Connect With Me
 
